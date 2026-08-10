@@ -2,11 +2,11 @@ cabal-version: 3.0
 name:          humblr
 version:       0.5.0.0
 synopsis:      Haskell wrapper for the Tumblr API
-homepage:      https://github.com/danwdart/humblr
+homepage:      https://github.com/emberdart/humblr
 license:       BSD-3-Clause
 license-file:  LICENSE
-author:        Nathan "Taneb" van Doorn, Dan Dart
-maintainer:    cabal@dandart.co.uk
+author:        Nathan "Taneb" van Doorn, Ember Dart
+maintainer:    cabal@emberdart.co.uk
 category:      Web
 build-type:    Simple
 
