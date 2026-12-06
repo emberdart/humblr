@@ -1,6 +1,6 @@
-cabal-version: 3.0
+cabal-version: 3
 name:          humblr
-version:       0.5.0.0
+version:       0.5
 synopsis:      Haskell wrapper for the Tumblr API
 homepage:      https://github.com/emberdart/humblr
 license:       BSD-3-Clause
@@ -18,10 +18,10 @@ library
 
   default-language:   GHC2021
   ghc-options:
-    -Weverything -Wno-unsafe -Wno-missing-import-lists
+    -O3 -Werror -Wall -Weverything -Wno-unsafe -Wno-missing-import-lists
     -Wno-missing-export-lists -Wno-implicit-prelude
     -Wno-missing-safe-haskell-mode -Wno-missing-kind-signatures
-    -Wno-missing-local-signatures -Werror -haddock -threaded -rtsopts
+    -Wno-missing-local-signatures -haddock -threaded -rtsopts
     -with-rtsopts=-N
 
   if impl(ghc >=9.8)
@@ -33,7 +33,7 @@ library
     Web.Tumblr.Types
 
   build-depends:
-    , aeson                 >=2.0.0.0
+    , aeson                 >=2.0
     , aeson-casing
     , attoparsec
     , authenticate-oauth
@@ -43,14 +43,14 @@ library
     , conduit-extra
     , http-conduit          >=1.9
     , http-types            >=0.7
-    , mtl                   >=2.0
+    , mtl                   >=2
     , open-browser
     , time                  >=1.4
     , unordered-containers  >=0.2
 
-  -- , attoparsec-conduit >= 1.0.0
+  -- , attoparsec-conduit >= 1
   -- , monad-control 
-  -- , old-locale >= 1.0
+  -- , old-locale >= 1
   -- , process
   -- , transformers
   hs-source-dirs:     src
@@ -66,10 +66,10 @@ test-suite humblr-test
     UnicodeSyntax
 
   ghc-options:
-    -Weverything -Wno-unsafe -Wno-missing-import-lists
+    -O3 -Werror -Wall -Weverything -Wno-unsafe -Wno-missing-import-lists
     -Wno-missing-export-lists -Wno-implicit-prelude
     -Wno-missing-safe-haskell-mode -Wno-missing-kind-signatures
-    -Wno-missing-local-signatures -Werror -haddock -threaded -rtsopts
+    -Wno-missing-local-signatures -haddock -threaded -rtsopts
     -with-rtsopts=-N
 
   if impl(ghc >=9.8)
